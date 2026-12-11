@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BrightNest Cleaning Co. provides reliable home and office cleaning services in Austin, Texas.">
+    <title>BrightNest Cleaning Co. | Home Cleaning in Austin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">Bright<span>Nest.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="nav-cta">Get a Free Quote</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content container">
+                <p class="eyebrow">A CLEANER HOME STARTS HERE</p>
+                <h1>Come Home to a <span>Fresh Start.</span></h1>
+                <p class="hero-description">
+                    Reliable home cleaning services that give you more
+                    time to enjoy the things that matter most.
+                </p>
+                <a href="#contact" class="btn">Request a Free Quote →</a>
+                <p class="hero-note">Friendly service. Reliable cleaning. Peace of mind.</p>
+            </div>
+        </section>
+
+        <section class="trust-section">
+            <div class="container trust-items">
+                <div>✓ Reliable Service</div>
+                <div>✓ Flexible Scheduling</div>
+                <div>✓ Attention to Detail</div>
+            </div>
+        </section>
+
+        <section class="services section-padding" id="services">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">WHAT WE DO</p>
+                    <h2>Cleaning Services for Every Home</h2>
+                    <p>Simple, dependable cleaning solutions for your space.</p>
+                </div>
+
+                <div class="service-grid">
+                    <article class="service-card">
+                        <div class="service-icon">🏠</div>
+                        <h3>Regular House Cleaning</h3>
+                        <p>Keep your home fresh, tidy, and comfortable with regular cleaning.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">✨</div>
+                        <h3>Deep Cleaning</h3>
+                        <p>A detailed clean for those areas that need extra attention.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">📦</div>
+                        <h3>Move-In / Move-Out</h3>
+                        <p>Get your space ready for a new beginning or its next owner.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🏢</div>
+                        <h3>Office Cleaning</h3>
+                        <p>Enjoy a cleaner, more welcoming workspace for your team.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section-padding" id="about">
+            <div class="container about-content">
+                <div>
+                    <p class="eyebrow">WHY BRIGHTNEST?</p>
+                    <h2>More Than Clean. A Better Way to Feel at Home.</h2>
+                </div>
+                <p>
+                    We believe a clean space makes everyday life better.
+                    Our goal is to make cleaning simple, convenient,
+                    and stress-free for every customer.
+                </p>
+            </div>
+        </section>
+
+        <section class="contact section-padding" id="contact">
+            <div class="container contact-content">
+                <div class="section-heading">
+                    <p class="eyebrow">LET'S GET STARTED</p>
+                    <h2>Ready for a Fresher Home?</h2>
+                    <p>Tell us a little about your cleaning needs.</p>
+                </div>
+
+                <form class="contact-form" name="quote-request" method="POST" data-netlify="true">
+                    <input type="hidden" name="form-name" value="quote-request">
+
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <label for="service">Cleaning Service</label>
+                    <select id="service" name="service" required>
+                        <option value="">Choose a service</option>
+                        <option>Regular House Cleaning</option>
+                        <option>Deep Cleaning</option>
+                        <option>Move-In / Move-Out</option>
+                        <option>Office Cleaning</option>
+                    </select>
+
+                    <button type="submit" class="btn">Request My Free Quote →</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <a href="#" class="logo">Bright<span>Nest.</span></a>
+            <p>© <span id="year"></span> BrightNest Cleaning Co. All rights reserved.</p>
+            <p>A fictional business website created for an applicant skills test.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
